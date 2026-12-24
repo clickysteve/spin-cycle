@@ -1,0 +1,4 @@
+Spin Cycle by AMFAS
+
+Installs the Audio Unit, VST3 and CLAP plugins into /Library/Audio/Plug-Ins.
+Restart your DAW afterwards. Check your pockets first.
